@@ -1,13 +1,13 @@
 id,prenom,nom,accessibles,recommandees,orientable
-P01,Amina,,IA GL,IA,True
-P02,Yacine,,GL CS,GL,True
-P03,Sara,,IA GL CS,CS,True
-P04,Karim,,,,False
-P05,Lina,,IA GL CS,IA GL CS,True
-P06,Mehdi,,GL CS,,True
-P07,Nour,,IA,IA,True
-P08,Rayan,,IA GL CS,IA CS,True
-P09,Imane,,IA GL CS,GL,True
-P10,Walid,,GL CS,,True
-P11,Chaima,,IA GL CS,GL,True
-P12,Oussama,,IA GL CS,CS,True
+P01,Amina,Karim,IA GL CS,IA,True
+P02,Yacine,Ahmed,IA GL CS,GL,True
+P03,Sara,Hani,IA GL CS,CS,True
+P04,Karim,Soltan,,,False
+P05,Lina,Safa,IA GL CS,IA GL CS,True
+P06,Mehdi,Mohammed,IA GL CS,,True
+P07,Nour,Ali,IA,IA,True
+P08,Rayan,Chams,IA GL CS,IA CS,True
+P09,Imane,Salim,IA GL CS,GL,True
+P10,Walid,Ahmed,IA GL CS,IA,True
+P11,Chaima,Hasan,IA GL CS,GL,True
+P12,Oussama,Mostapha,IA GL CS,CS,True

@@ -204,57 +204,5 @@
       "securite",
       "ia"
     ]
-  },
-  {
-    "id": "P13",
-    "prenom": "test",
-    "nom": "test",
-    "moyenne": 18,
-    "maths": 20,
-    "algo": 20,
-    "prog": 19,
-    "reseaux": 18,
-    "competences": [
-      "git",
-      "python"
-    ],
-    "interets": [
-      "ia"
-    ]
-  },
-  {
-    "id": "P14",
-    "prenom": "hmaaar",
-    "nom": "kbiiir",
-    "moyenne": 11.1,
-    "maths": 11.5,
-    "algo": 6,
-    "prog": 8,
-    "reseaux": 7,
-    "competences": [
-      "python"
-    ],
-    "interets": [
-      "dev",
-      "ia",
-      "securite"
-    ]
-  },
-  {
-    "id": "P15",
-    "prenom": "teest",
-    "nom": "one",
-    "moyenne": 10,
-    "maths": 7,
-    "algo": 11.5,
-    "prog": 10,
-    "reseaux": 10.5,
-    "competences": [
-      "projet_equipe",
-      "linux"
-    ],
-    "interets": [
-      "ia"
-    ]
   }
 ]

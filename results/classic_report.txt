@@ -1,24 +1,24 @@
 ==============================================================================
-P01 - Amina
+P01 - Amina Karim
   moyenne=15.2  maths=16  algo=15  prog=14  reseaux=11
   competences=['python', 'statistiques']  interets=['ia', 'donnees']
 
-  Spécialités accessibles   : ['IA', 'GL']
+  Spécialités accessibles   : ['IA', 'GL', 'CS']
   Spécialités recommandées  : ['IA']
   Orientable                : True
 
   --- IA (Intelligence artificielle) ---
   Accessible, preuve :
     accessible(P01, IA)   <= règle A_IA
-        moyenne_ge(P01, 13)   [fait de base]
-        bon_en(P01, maths)   [fait de base]
-        bon_en(P01, algo)   [fait de base]
+        moyenne_ge(P01, 12)   [fait de base]
+        valide_en(P01, maths)   [fait de base]
+        valide_en(P01, algo)   [fait de base]
   Recommandée, preuve :
     recommande(P01, IA)   <= règle R_IA_1
         accessible(P01, IA)   <= règle A_IA
-            moyenne_ge(P01, 13)   [fait de base]
-            bon_en(P01, maths)   [fait de base]
-            bon_en(P01, algo)   [fait de base]
+            moyenne_ge(P01, 12)   [fait de base]
+            valide_en(P01, maths)   [fait de base]
+            valide_en(P01, algo)   [fait de base]
         interet(P01, ia)   [fait de base]
         fort_en(P01, maths)   [fait de base]
         competence(P01, python)   [fait de base]
@@ -27,38 +27,48 @@ P01 - Amina
   --- GL (Génie logiciel) ---
   Accessible, preuve :
     accessible(P01, GL)   <= règle A_GL
-        moyenne_ge(P01, 11)   [fait de base]
-        bon_en(P01, algo)   [fait de base]
-        bon_en(P01, prog)   [fait de base]
+        moyenne_ge(P01, 10)   [fait de base]
+        valide_en(P01, algo)   [fait de base]
+        valide_en(P01, prog)   [fait de base]
   Non recommandée. Règle la plus proche R_GL_1 : manque -> interet(P01, dev)
 
   --- CS (Cybersécurité) ---
-  Non accessible. Règle A_CS : prémisses non satisfaites -> bon_en(P01, reseaux)
+  Accessible, preuve :
+    accessible(P01, CS)   <= règle A_CS
+        moyenne_ge(P01, 11)   [fait de base]
+        valide_en(P01, reseaux)   [fait de base]
+        valide_en(P01, prog)   [fait de base]
+  Non recommandée. Règle la plus proche R_CS_1 : manque -> interet(P01, securite), fort_en(P01, reseaux)
 
 ==============================================================================
-P02 - Yacine
+P02 - Yacine Ahmed
   moyenne=13.4  maths=11  algo=14  prog=16  reseaux=12
   competences=['poo', 'web', 'git', 'projet_equipe']  interets=['dev']
 
-  Spécialités accessibles   : ['GL', 'CS']
+  Spécialités accessibles   : ['IA', 'GL', 'CS']
   Spécialités recommandées  : ['GL']
   Orientable                : True
 
   --- IA (Intelligence artificielle) ---
-  Non accessible. Règle A_IA : prémisses non satisfaites -> bon_en(P02, maths)
+  Accessible, preuve :
+    accessible(P02, IA)   <= règle A_IA
+        moyenne_ge(P02, 12)   [fait de base]
+        valide_en(P02, maths)   [fait de base]
+        valide_en(P02, algo)   [fait de base]
+  Non recommandée. Règle la plus proche R_IA_2 : manque -> interet(P02, donnees), fort_en(P02, maths)
 
   --- GL (Génie logiciel) ---
   Accessible, preuve :
     accessible(P02, GL)   <= règle A_GL
-        moyenne_ge(P02, 11)   [fait de base]
-        bon_en(P02, algo)   [fait de base]
-        bon_en(P02, prog)   [fait de base]
+        moyenne_ge(P02, 10)   [fait de base]
+        valide_en(P02, algo)   [fait de base]
+        valide_en(P02, prog)   [fait de base]
   Recommandée, preuve :
     recommande(P02, GL)   <= règle R_GL_1
         accessible(P02, GL)   <= règle A_GL
-            moyenne_ge(P02, 11)   [fait de base]
-            bon_en(P02, algo)   [fait de base]
-            bon_en(P02, prog)   [fait de base]
+            moyenne_ge(P02, 10)   [fait de base]
+            valide_en(P02, algo)   [fait de base]
+            valide_en(P02, prog)   [fait de base]
         interet(P02, dev)   [fait de base]
         fort_en(P02, prog)   [fait de base]
     (autres règles qui concluent aussi : R_GL_2)
@@ -66,13 +76,13 @@ P02 - Yacine
   --- CS (Cybersécurité) ---
   Accessible, preuve :
     accessible(P02, CS)   <= règle A_CS
-        moyenne_ge(P02, 12)   [fait de base]
-        bon_en(P02, reseaux)   [fait de base]
-        bon_en(P02, prog)   [fait de base]
+        moyenne_ge(P02, 11)   [fait de base]
+        valide_en(P02, reseaux)   [fait de base]
+        valide_en(P02, prog)   [fait de base]
   Non recommandée. Règle la plus proche R_CS_1 : manque -> interet(P02, securite), fort_en(P02, reseaux)
 
 ==============================================================================
-P03 - Sara
+P03 - Sara Hani
   moyenne=14.1  maths=13  algo=13  prog=12  reseaux=17
   competences=['linux', 'cryptographie', 'reseaux_admin']  interets=['securite']
 
@@ -83,37 +93,37 @@ P03 - Sara
   --- IA (Intelligence artificielle) ---
   Accessible, preuve :
     accessible(P03, IA)   <= règle A_IA
-        moyenne_ge(P03, 13)   [fait de base]
-        bon_en(P03, maths)   [fait de base]
-        bon_en(P03, algo)   [fait de base]
+        moyenne_ge(P03, 12)   [fait de base]
+        valide_en(P03, maths)   [fait de base]
+        valide_en(P03, algo)   [fait de base]
   Non recommandée. Règle la plus proche R_IA_1 : manque -> interet(P03, ia), fort_en(P03, maths), competence(P03, python)
 
   --- GL (Génie logiciel) ---
   Accessible, preuve :
     accessible(P03, GL)   <= règle A_GL
-        moyenne_ge(P03, 11)   [fait de base]
-        bon_en(P03, algo)   [fait de base]
-        bon_en(P03, prog)   [fait de base]
+        moyenne_ge(P03, 10)   [fait de base]
+        valide_en(P03, algo)   [fait de base]
+        valide_en(P03, prog)   [fait de base]
   Non recommandée. Règle la plus proche R_GL_1 : manque -> interet(P03, dev), fort_en(P03, prog)
 
   --- CS (Cybersécurité) ---
   Accessible, preuve :
     accessible(P03, CS)   <= règle A_CS
-        moyenne_ge(P03, 12)   [fait de base]
-        bon_en(P03, reseaux)   [fait de base]
-        bon_en(P03, prog)   [fait de base]
+        moyenne_ge(P03, 11)   [fait de base]
+        valide_en(P03, reseaux)   [fait de base]
+        valide_en(P03, prog)   [fait de base]
   Recommandée, preuve :
     recommande(P03, CS)   <= règle R_CS_1
         accessible(P03, CS)   <= règle A_CS
-            moyenne_ge(P03, 12)   [fait de base]
-            bon_en(P03, reseaux)   [fait de base]
-            bon_en(P03, prog)   [fait de base]
+            moyenne_ge(P03, 11)   [fait de base]
+            valide_en(P03, reseaux)   [fait de base]
+            valide_en(P03, prog)   [fait de base]
         interet(P03, securite)   [fait de base]
         fort_en(P03, reseaux)   [fait de base]
     (autres règles qui concluent aussi : R_CS_2)
 
 ==============================================================================
-P04 - Karim
+P04 - Karim Soltan
   moyenne=9.8  maths=10  algo=9  prog=11  reseaux=10
   competences=[]  interets=['dev']
 
@@ -122,16 +132,16 @@ P04 - Karim
   Orientable                : False
 
   --- IA (Intelligence artificielle) ---
-  Non accessible. Règle A_IA : prémisses non satisfaites -> moyenne_ge(P04, 13), bon_en(P04, maths), bon_en(P04, algo)
+  Non accessible. Règle A_IA : prémisses non satisfaites -> moyenne_ge(P04, 12), valide_en(P04, algo)
 
   --- GL (Génie logiciel) ---
-  Non accessible. Règle A_GL : prémisses non satisfaites -> moyenne_ge(P04, 11), bon_en(P04, algo), bon_en(P04, prog)
+  Non accessible. Règle A_GL : prémisses non satisfaites -> moyenne_ge(P04, 10), valide_en(P04, algo)
 
   --- CS (Cybersécurité) ---
-  Non accessible. Règle A_CS : prémisses non satisfaites -> moyenne_ge(P04, 12), bon_en(P04, reseaux), bon_en(P04, prog)
+  Non accessible. Règle A_CS : prémisses non satisfaites -> moyenne_ge(P04, 11)
 
 ==============================================================================
-P05 - Lina
+P05 - Lina Safa
   moyenne=16.5  maths=17  algo=16  prog=15  reseaux=14
   competences=['python', 'poo', 'linux', 'statistiques']  interets=['ia', 'dev', 'securite']
 
@@ -142,15 +152,15 @@ P05 - Lina
   --- IA (Intelligence artificielle) ---
   Accessible, preuve :
     accessible(P05, IA)   <= règle A_IA
-        moyenne_ge(P05, 13)   [fait de base]
-        bon_en(P05, maths)   [fait de base]
-        bon_en(P05, algo)   [fait de base]
+        moyenne_ge(P05, 12)   [fait de base]
+        valide_en(P05, maths)   [fait de base]
+        valide_en(P05, algo)   [fait de base]
   Recommandée, preuve :
     recommande(P05, IA)   <= règle R_IA_1
         accessible(P05, IA)   <= règle A_IA
-            moyenne_ge(P05, 13)   [fait de base]
-            bon_en(P05, maths)   [fait de base]
-            bon_en(P05, algo)   [fait de base]
+            moyenne_ge(P05, 12)   [fait de base]
+            valide_en(P05, maths)   [fait de base]
+            valide_en(P05, algo)   [fait de base]
         interet(P05, ia)   [fait de base]
         fort_en(P05, maths)   [fait de base]
         competence(P05, python)   [fait de base]
@@ -158,63 +168,68 @@ P05 - Lina
   --- GL (Génie logiciel) ---
   Accessible, preuve :
     accessible(P05, GL)   <= règle A_GL
-        moyenne_ge(P05, 11)   [fait de base]
-        bon_en(P05, algo)   [fait de base]
-        bon_en(P05, prog)   [fait de base]
+        moyenne_ge(P05, 10)   [fait de base]
+        valide_en(P05, algo)   [fait de base]
+        valide_en(P05, prog)   [fait de base]
   Recommandée, preuve :
     recommande(P05, GL)   <= règle R_GL_1
         accessible(P05, GL)   <= règle A_GL
-            moyenne_ge(P05, 11)   [fait de base]
-            bon_en(P05, algo)   [fait de base]
-            bon_en(P05, prog)   [fait de base]
+            moyenne_ge(P05, 10)   [fait de base]
+            valide_en(P05, algo)   [fait de base]
+            valide_en(P05, prog)   [fait de base]
         interet(P05, dev)   [fait de base]
         fort_en(P05, prog)   [fait de base]
 
   --- CS (Cybersécurité) ---
   Accessible, preuve :
     accessible(P05, CS)   <= règle A_CS
-        moyenne_ge(P05, 12)   [fait de base]
-        bon_en(P05, reseaux)   [fait de base]
-        bon_en(P05, prog)   [fait de base]
+        moyenne_ge(P05, 11)   [fait de base]
+        valide_en(P05, reseaux)   [fait de base]
+        valide_en(P05, prog)   [fait de base]
   Recommandée, preuve :
     recommande(P05, CS)   <= règle R_CS_1
         accessible(P05, CS)   <= règle A_CS
-            moyenne_ge(P05, 12)   [fait de base]
-            bon_en(P05, reseaux)   [fait de base]
-            bon_en(P05, prog)   [fait de base]
+            moyenne_ge(P05, 11)   [fait de base]
+            valide_en(P05, reseaux)   [fait de base]
+            valide_en(P05, prog)   [fait de base]
         interet(P05, securite)   [fait de base]
         fort_en(P05, reseaux)   [fait de base]
 
 ==============================================================================
-P06 - Mehdi
+P06 - Mehdi Mohammed
   moyenne=12.5  maths=12  algo=12  prog=12  reseaux=12
   competences=[]  interets=['dev']
 
-  Spécialités accessibles   : ['GL', 'CS']
+  Spécialités accessibles   : ['IA', 'GL', 'CS']
   Spécialités recommandées  : aucune
   Orientable                : True
 
   --- IA (Intelligence artificielle) ---
-  Non accessible. Règle A_IA : prémisses non satisfaites -> moyenne_ge(P06, 13)
+  Accessible, preuve :
+    accessible(P06, IA)   <= règle A_IA
+        moyenne_ge(P06, 12)   [fait de base]
+        valide_en(P06, maths)   [fait de base]
+        valide_en(P06, algo)   [fait de base]
+  Non recommandée. Règle la plus proche R_IA_1 : manque -> interet(P06, ia), fort_en(P06, maths), competence(P06, python)
 
   --- GL (Génie logiciel) ---
   Accessible, preuve :
     accessible(P06, GL)   <= règle A_GL
-        moyenne_ge(P06, 11)   [fait de base]
-        bon_en(P06, algo)   [fait de base]
-        bon_en(P06, prog)   [fait de base]
+        moyenne_ge(P06, 10)   [fait de base]
+        valide_en(P06, algo)   [fait de base]
+        valide_en(P06, prog)   [fait de base]
   Non recommandée. Règle la plus proche R_GL_1 : manque -> fort_en(P06, prog)
 
   --- CS (Cybersécurité) ---
   Accessible, preuve :
     accessible(P06, CS)   <= règle A_CS
-        moyenne_ge(P06, 12)   [fait de base]
-        bon_en(P06, reseaux)   [fait de base]
-        bon_en(P06, prog)   [fait de base]
+        moyenne_ge(P06, 11)   [fait de base]
+        valide_en(P06, reseaux)   [fait de base]
+        valide_en(P06, prog)   [fait de base]
   Non recommandée. Règle la plus proche R_CS_1 : manque -> interet(P06, securite), fort_en(P06, reseaux)
 
 ==============================================================================
-P07 - Nour
+P07 - Nour Ali
   moyenne=14.8  maths=15  algo=15  prog=9  reseaux=13
   competences=['python', 'statistiques']  interets=['donnees']
 
@@ -225,27 +240,27 @@ P07 - Nour
   --- IA (Intelligence artificielle) ---
   Accessible, preuve :
     accessible(P07, IA)   <= règle A_IA
-        moyenne_ge(P07, 13)   [fait de base]
-        bon_en(P07, maths)   [fait de base]
-        bon_en(P07, algo)   [fait de base]
+        moyenne_ge(P07, 12)   [fait de base]
+        valide_en(P07, maths)   [fait de base]
+        valide_en(P07, algo)   [fait de base]
   Recommandée, preuve :
     recommande(P07, IA)   <= règle R_IA_2
         accessible(P07, IA)   <= règle A_IA
-            moyenne_ge(P07, 13)   [fait de base]
-            bon_en(P07, maths)   [fait de base]
-            bon_en(P07, algo)   [fait de base]
+            moyenne_ge(P07, 12)   [fait de base]
+            valide_en(P07, maths)   [fait de base]
+            valide_en(P07, algo)   [fait de base]
         interet(P07, donnees)   [fait de base]
         fort_en(P07, maths)   [fait de base]
         fort_en(P07, algo)   [fait de base]
 
   --- GL (Génie logiciel) ---
-  Non accessible. Règle A_GL : prémisses non satisfaites -> bon_en(P07, prog)
+  Non accessible. Règle A_GL : prémisses non satisfaites -> valide_en(P07, prog)
 
   --- CS (Cybersécurité) ---
-  Non accessible. Règle A_CS : prémisses non satisfaites -> bon_en(P07, prog)
+  Non accessible. Règle A_CS : prémisses non satisfaites -> valide_en(P07, prog)
 
 ==============================================================================
-P08 - Rayan
+P08 - Rayan Chams
   moyenne=15.0  maths=15  algo=14  prog=14  reseaux=15
   competences=['python', 'linux']  interets=['ia', 'securite']
 
@@ -256,15 +271,15 @@ P08 - Rayan
   --- IA (Intelligence artificielle) ---
   Accessible, preuve :
     accessible(P08, IA)   <= règle A_IA
-        moyenne_ge(P08, 13)   [fait de base]
-        bon_en(P08, maths)   [fait de base]
-        bon_en(P08, algo)   [fait de base]
+        moyenne_ge(P08, 12)   [fait de base]
+        valide_en(P08, maths)   [fait de base]
+        valide_en(P08, algo)   [fait de base]
   Recommandée, preuve :
     recommande(P08, IA)   <= règle R_IA_1
         accessible(P08, IA)   <= règle A_IA
-            moyenne_ge(P08, 13)   [fait de base]
-            bon_en(P08, maths)   [fait de base]
-            bon_en(P08, algo)   [fait de base]
+            moyenne_ge(P08, 12)   [fait de base]
+            valide_en(P08, maths)   [fait de base]
+            valide_en(P08, algo)   [fait de base]
         interet(P08, ia)   [fait de base]
         fort_en(P08, maths)   [fait de base]
         competence(P08, python)   [fait de base]
@@ -272,28 +287,28 @@ P08 - Rayan
   --- GL (Génie logiciel) ---
   Accessible, preuve :
     accessible(P08, GL)   <= règle A_GL
-        moyenne_ge(P08, 11)   [fait de base]
-        bon_en(P08, algo)   [fait de base]
-        bon_en(P08, prog)   [fait de base]
+        moyenne_ge(P08, 10)   [fait de base]
+        valide_en(P08, algo)   [fait de base]
+        valide_en(P08, prog)   [fait de base]
   Non recommandée. Règle la plus proche R_GL_1 : manque -> interet(P08, dev)
 
   --- CS (Cybersécurité) ---
   Accessible, preuve :
     accessible(P08, CS)   <= règle A_CS
-        moyenne_ge(P08, 12)   [fait de base]
-        bon_en(P08, reseaux)   [fait de base]
-        bon_en(P08, prog)   [fait de base]
+        moyenne_ge(P08, 11)   [fait de base]
+        valide_en(P08, reseaux)   [fait de base]
+        valide_en(P08, prog)   [fait de base]
   Recommandée, preuve :
     recommande(P08, CS)   <= règle R_CS_1
         accessible(P08, CS)   <= règle A_CS
-            moyenne_ge(P08, 12)   [fait de base]
-            bon_en(P08, reseaux)   [fait de base]
-            bon_en(P08, prog)   [fait de base]
+            moyenne_ge(P08, 11)   [fait de base]
+            valide_en(P08, reseaux)   [fait de base]
+            valide_en(P08, prog)   [fait de base]
         interet(P08, securite)   [fait de base]
         fort_en(P08, reseaux)   [fait de base]
 
 ==============================================================================
-P09 - Imane
+P09 - Imane Salim
   moyenne=13.0  maths=12  algo=12  prog=13  reseaux=13
   competences=['poo', 'projet_equipe']  interets=[]
 
@@ -304,64 +319,77 @@ P09 - Imane
   --- IA (Intelligence artificielle) ---
   Accessible, preuve :
     accessible(P09, IA)   <= règle A_IA
-        moyenne_ge(P09, 13)   [fait de base]
-        bon_en(P09, maths)   [fait de base]
-        bon_en(P09, algo)   [fait de base]
+        moyenne_ge(P09, 12)   [fait de base]
+        valide_en(P09, maths)   [fait de base]
+        valide_en(P09, algo)   [fait de base]
   Non recommandée. Règle la plus proche R_IA_1 : manque -> interet(P09, ia), fort_en(P09, maths), competence(P09, python)
 
   --- GL (Génie logiciel) ---
   Accessible, preuve :
     accessible(P09, GL)   <= règle A_GL
-        moyenne_ge(P09, 11)   [fait de base]
-        bon_en(P09, algo)   [fait de base]
-        bon_en(P09, prog)   [fait de base]
+        moyenne_ge(P09, 10)   [fait de base]
+        valide_en(P09, algo)   [fait de base]
+        valide_en(P09, prog)   [fait de base]
   Recommandée, preuve :
     recommande(P09, GL)   <= règle R_GL_2
         accessible(P09, GL)   <= règle A_GL
-            moyenne_ge(P09, 11)   [fait de base]
-            bon_en(P09, algo)   [fait de base]
-            bon_en(P09, prog)   [fait de base]
+            moyenne_ge(P09, 10)   [fait de base]
+            valide_en(P09, algo)   [fait de base]
+            valide_en(P09, prog)   [fait de base]
         competence(P09, poo)   [fait de base]
         competence(P09, projet_equipe)   [fait de base]
 
   --- CS (Cybersécurité) ---
   Accessible, preuve :
     accessible(P09, CS)   <= règle A_CS
-        moyenne_ge(P09, 12)   [fait de base]
-        bon_en(P09, reseaux)   [fait de base]
-        bon_en(P09, prog)   [fait de base]
+        moyenne_ge(P09, 11)   [fait de base]
+        valide_en(P09, reseaux)   [fait de base]
+        valide_en(P09, prog)   [fait de base]
   Non recommandée. Règle la plus proche R_CS_1 : manque -> interet(P09, securite), fort_en(P09, reseaux)
 
 ==============================================================================
-P10 - Walid
+P10 - Walid Ahmed
   moyenne=12.9  maths=14  algo=14  prog=13  reseaux=13
   competences=['python']  interets=['ia']
 
-  Spécialités accessibles   : ['GL', 'CS']
-  Spécialités recommandées  : aucune
+  Spécialités accessibles   : ['IA', 'GL', 'CS']
+  Spécialités recommandées  : ['IA']
   Orientable                : True
 
   --- IA (Intelligence artificielle) ---
-  Non accessible. Règle A_IA : prémisses non satisfaites -> moyenne_ge(P10, 13)
+  Accessible, preuve :
+    accessible(P10, IA)   <= règle A_IA
+        moyenne_ge(P10, 12)   [fait de base]
+        valide_en(P10, maths)   [fait de base]
+        valide_en(P10, algo)   [fait de base]
+  Recommandée, preuve :
+    recommande(P10, IA)   <= règle R_IA_1
+        accessible(P10, IA)   <= règle A_IA
+            moyenne_ge(P10, 12)   [fait de base]
+            valide_en(P10, maths)   [fait de base]
+            valide_en(P10, algo)   [fait de base]
+        interet(P10, ia)   [fait de base]
+        fort_en(P10, maths)   [fait de base]
+        competence(P10, python)   [fait de base]
 
   --- GL (Génie logiciel) ---
   Accessible, preuve :
     accessible(P10, GL)   <= règle A_GL
-        moyenne_ge(P10, 11)   [fait de base]
-        bon_en(P10, algo)   [fait de base]
-        bon_en(P10, prog)   [fait de base]
+        moyenne_ge(P10, 10)   [fait de base]
+        valide_en(P10, algo)   [fait de base]
+        valide_en(P10, prog)   [fait de base]
   Non recommandée. Règle la plus proche R_GL_1 : manque -> interet(P10, dev), fort_en(P10, prog)
 
   --- CS (Cybersécurité) ---
   Accessible, preuve :
     accessible(P10, CS)   <= règle A_CS
-        moyenne_ge(P10, 12)   [fait de base]
-        bon_en(P10, reseaux)   [fait de base]
-        bon_en(P10, prog)   [fait de base]
+        moyenne_ge(P10, 11)   [fait de base]
+        valide_en(P10, reseaux)   [fait de base]
+        valide_en(P10, prog)   [fait de base]
   Non recommandée. Règle la plus proche R_CS_1 : manque -> interet(P10, securite), fort_en(P10, reseaux)
 
 ==============================================================================
-P11 - Chaima
+P11 - Chaima Hasan
   moyenne=14.5  maths=14  algo=14  prog=15  reseaux=14
   competences=['poo', 'web']  interets=['dev']
 
@@ -372,36 +400,36 @@ P11 - Chaima
   --- IA (Intelligence artificielle) ---
   Accessible, preuve :
     accessible(P11, IA)   <= règle A_IA
-        moyenne_ge(P11, 13)   [fait de base]
-        bon_en(P11, maths)   [fait de base]
-        bon_en(P11, algo)   [fait de base]
+        moyenne_ge(P11, 12)   [fait de base]
+        valide_en(P11, maths)   [fait de base]
+        valide_en(P11, algo)   [fait de base]
   Non recommandée. Règle la plus proche R_IA_2 : manque -> interet(P11, donnees)
 
   --- GL (Génie logiciel) ---
   Accessible, preuve :
     accessible(P11, GL)   <= règle A_GL
-        moyenne_ge(P11, 11)   [fait de base]
-        bon_en(P11, algo)   [fait de base]
-        bon_en(P11, prog)   [fait de base]
+        moyenne_ge(P11, 10)   [fait de base]
+        valide_en(P11, algo)   [fait de base]
+        valide_en(P11, prog)   [fait de base]
   Recommandée, preuve :
     recommande(P11, GL)   <= règle R_GL_1
         accessible(P11, GL)   <= règle A_GL
-            moyenne_ge(P11, 11)   [fait de base]
-            bon_en(P11, algo)   [fait de base]
-            bon_en(P11, prog)   [fait de base]
+            moyenne_ge(P11, 10)   [fait de base]
+            valide_en(P11, algo)   [fait de base]
+            valide_en(P11, prog)   [fait de base]
         interet(P11, dev)   [fait de base]
         fort_en(P11, prog)   [fait de base]
 
   --- CS (Cybersécurité) ---
   Accessible, preuve :
     accessible(P11, CS)   <= règle A_CS
-        moyenne_ge(P11, 12)   [fait de base]
-        bon_en(P11, reseaux)   [fait de base]
-        bon_en(P11, prog)   [fait de base]
+        moyenne_ge(P11, 11)   [fait de base]
+        valide_en(P11, reseaux)   [fait de base]
+        valide_en(P11, prog)   [fait de base]
   Non recommandée. Règle la plus proche R_CS_1 : manque -> interet(P11, securite)
 
 ==============================================================================
-P12 - Oussama
+P12 - Oussama Mostapha
   moyenne=13.8  maths=12  algo=13  prog=14  reseaux=15
   competences=['linux', 'cryptographie', 'python']  interets=['securite', 'ia']
 
@@ -412,31 +440,31 @@ P12 - Oussama
   --- IA (Intelligence artificielle) ---
   Accessible, preuve :
     accessible(P12, IA)   <= règle A_IA
-        moyenne_ge(P12, 13)   [fait de base]
-        bon_en(P12, maths)   [fait de base]
-        bon_en(P12, algo)   [fait de base]
+        moyenne_ge(P12, 12)   [fait de base]
+        valide_en(P12, maths)   [fait de base]
+        valide_en(P12, algo)   [fait de base]
   Non recommandée. Règle la plus proche R_IA_1 : manque -> fort_en(P12, maths)
 
   --- GL (Génie logiciel) ---
   Accessible, preuve :
     accessible(P12, GL)   <= règle A_GL
-        moyenne_ge(P12, 11)   [fait de base]
-        bon_en(P12, algo)   [fait de base]
-        bon_en(P12, prog)   [fait de base]
+        moyenne_ge(P12, 10)   [fait de base]
+        valide_en(P12, algo)   [fait de base]
+        valide_en(P12, prog)   [fait de base]
   Non recommandée. Règle la plus proche R_GL_1 : manque -> interet(P12, dev)
 
   --- CS (Cybersécurité) ---
   Accessible, preuve :
     accessible(P12, CS)   <= règle A_CS
-        moyenne_ge(P12, 12)   [fait de base]
-        bon_en(P12, reseaux)   [fait de base]
-        bon_en(P12, prog)   [fait de base]
+        moyenne_ge(P12, 11)   [fait de base]
+        valide_en(P12, reseaux)   [fait de base]
+        valide_en(P12, prog)   [fait de base]
   Recommandée, preuve :
     recommande(P12, CS)   <= règle R_CS_1
         accessible(P12, CS)   <= règle A_CS
-            moyenne_ge(P12, 12)   [fait de base]
-            bon_en(P12, reseaux)   [fait de base]
-            bon_en(P12, prog)   [fait de base]
+            moyenne_ge(P12, 11)   [fait de base]
+            valide_en(P12, reseaux)   [fait de base]
+            valide_en(P12, prog)   [fait de base]
         interet(P12, securite)   [fait de base]
         fort_en(P12, reseaux)   [fait de base]
     (autres règles qui concluent aussi : R_CS_2)
@@ -446,15 +474,15 @@ P12 - Oussama
 RÉCAPITULATIF - LOGIQUE CLASSIQUE
 ==============================================================================
 ID   Étudiant          Accessibles     Recommandées    Orientable
-P01  Amina             IA,GL           IA              oui
-P02  Yacine            GL,CS           GL              oui
-P03  Sara              IA,GL,CS        CS              oui
-P04  Karim             -               -               non
-P05  Lina              IA,GL,CS        IA,GL,CS        oui
-P06  Mehdi             GL,CS           -               oui
-P07  Nour              IA              IA              oui
-P08  Rayan             IA,GL,CS        IA,CS           oui
-P09  Imane             IA,GL,CS        GL              oui
-P10  Walid             GL,CS           -               oui
-P11  Chaima            IA,GL,CS        GL              oui
-P12  Oussama           IA,GL,CS        CS              oui
+P01  Amina Karim       IA,GL,CS        IA              oui
+P02  Yacine Ahmed      IA,GL,CS        GL              oui
+P03  Sara Hani         IA,GL,CS        CS              oui
+P04  Karim Soltan      -               -               non
+P05  Lina Safa         IA,GL,CS        IA,GL,CS        oui
+P06  Mehdi Mohammed    IA,GL,CS        -               oui
+P07  Nour Ali          IA              IA              oui
+P08  Rayan Chams       IA,GL,CS        IA,CS           oui
+P09  Imane Salim       IA,GL,CS        GL              oui
+P10  Walid Ahmed       IA,GL,CS        IA              oui
+P11  Chaima Hasan      IA,GL,CS        GL              oui
+P12  Oussama Mostapha  IA,GL,CS        CS              oui
