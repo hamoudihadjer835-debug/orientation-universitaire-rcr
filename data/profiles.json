@@ -1,0 +1,260 @@
+[
+  {
+    "id": "P01",
+    "prenom": "Amina",
+    "nom": "Karim",
+    "moyenne": 15.2,
+    "maths": 16,
+    "algo": 15,
+    "prog": 14,
+    "reseaux": 11,
+    "competences": [
+      "python",
+      "statistiques"
+    ],
+    "interets": [
+      "ia",
+      "donnees"
+    ]
+  },
+  {
+    "id": "P02",
+    "prenom": "Yacine",
+    "nom": "Ahmed",
+    "moyenne": 13.4,
+    "maths": 11,
+    "algo": 14,
+    "prog": 16,
+    "reseaux": 12,
+    "competences": [
+      "poo",
+      "web",
+      "git",
+      "projet_equipe"
+    ],
+    "interets": [
+      "dev"
+    ]
+  },
+  {
+    "id": "P03",
+    "prenom": "Sara",
+    "nom": "Hani",
+    "moyenne": 14.1,
+    "maths": 13,
+    "algo": 13,
+    "prog": 12,
+    "reseaux": 17,
+    "competences": [
+      "linux",
+      "cryptographie",
+      "reseaux_admin"
+    ],
+    "interets": [
+      "securite"
+    ]
+  },
+  {
+    "id": "P04",
+    "prenom": "Karim",
+    "nom": "Soltan",
+    "moyenne": 9.8,
+    "maths": 10,
+    "algo": 9,
+    "prog": 11,
+    "reseaux": 10,
+    "competences": [],
+    "interets": [
+      "dev"
+    ]
+  },
+  {
+    "id": "P05",
+    "prenom": "Lina",
+    "nom": "Safa",
+    "moyenne": 16.5,
+    "maths": 17,
+    "algo": 16,
+    "prog": 15,
+    "reseaux": 14,
+    "competences": [
+      "python",
+      "poo",
+      "linux",
+      "statistiques"
+    ],
+    "interets": [
+      "ia",
+      "dev",
+      "securite"
+    ]
+  },
+  {
+    "id": "P06",
+    "prenom": "Mehdi",
+    "nom": "Mohammed",
+    "moyenne": 12.5,
+    "maths": 12,
+    "algo": 12,
+    "prog": 12,
+    "reseaux": 12,
+    "competences": [],
+    "interets": [
+      "dev"
+    ]
+  },
+  {
+    "id": "P07",
+    "prenom": "Nour",
+    "nom": "Ali",
+    "moyenne": 14.8,
+    "maths": 15,
+    "algo": 15,
+    "prog": 9,
+    "reseaux": 13,
+    "competences": [
+      "python",
+      "statistiques"
+    ],
+    "interets": [
+      "donnees"
+    ]
+  },
+  {
+    "id": "P08",
+    "prenom": "Rayan",
+    "nom": "Chams",
+    "moyenne": 15.0,
+    "maths": 15,
+    "algo": 14,
+    "prog": 14,
+    "reseaux": 15,
+    "competences": [
+      "python",
+      "linux"
+    ],
+    "interets": [
+      "ia",
+      "securite"
+    ]
+  },
+  {
+    "id": "P09",
+    "prenom": "Imane",
+    "nom": "Salim",
+    "moyenne": 13.0,
+    "maths": 12,
+    "algo": 12,
+    "prog": 13,
+    "reseaux": 13,
+    "competences": [
+      "poo",
+      "projet_equipe"
+    ],
+    "interets": []
+  },
+  {
+    "id": "P10",
+    "prenom": "Walid",
+    "nom": "Ahmed",
+    "moyenne": 12.9,
+    "maths": 14,
+    "algo": 14,
+    "prog": 13,
+    "reseaux": 13,
+    "competences": [
+      "python"
+    ],
+    "interets": [
+      "ia"
+    ]
+  },
+  {
+    "id": "P11",
+    "prenom": "Chaima",
+    "nom": "Hasan",
+    "moyenne": 14.5,
+    "maths": 14,
+    "algo": 14,
+    "prog": 15,
+    "reseaux": 14,
+    "competences": [
+      "poo",
+      "web"
+    ],
+    "interets": [
+      "dev"
+    ]
+  },
+  {
+    "id": "P12",
+    "prenom": "Oussama",
+    "nom": "Mostapha",
+    "moyenne": 13.8,
+    "maths": 12,
+    "algo": 13,
+    "prog": 14,
+    "reseaux": 15,
+    "competences": [
+      "linux",
+      "cryptographie",
+      "python"
+    ],
+    "interets": [
+      "securite",
+      "ia"
+    ]
+  },
+  {
+    "id": "P13",
+    "prenom": "test",
+    "nom": "test",
+    "moyenne": 18,
+    "maths": 20,
+    "algo": 20,
+    "prog": 19,
+    "reseaux": 18,
+    "competences": [
+      "git",
+      "python"
+    ],
+    "interets": [
+      "ia"
+    ]
+  },
+  {
+    "id": "P14",
+    "prenom": "hmaaar",
+    "nom": "kbiiir",
+    "moyenne": 11.1,
+    "maths": 11.5,
+    "algo": 6,
+    "prog": 8,
+    "reseaux": 7,
+    "competences": [
+      "python"
+    ],
+    "interets": [
+      "dev",
+      "ia",
+      "securite"
+    ]
+  },
+  {
+    "id": "P15",
+    "prenom": "teest",
+    "nom": "one",
+    "moyenne": 10,
+    "maths": 7,
+    "algo": 11.5,
+    "prog": 10,
+    "reseaux": 10.5,
+    "competences": [
+      "projet_equipe",
+      "linux"
+    ],
+    "interets": [
+      "ia"
+    ]
+  }
+]
